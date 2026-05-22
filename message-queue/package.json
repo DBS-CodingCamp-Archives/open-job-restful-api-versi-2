@@ -1,0 +1,26 @@
+{
+  "name": "message-queue",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "ibrhm",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/consumers/application-consumer.js",
+    "dev": "nodemon src/consumers/application-consumer.js",
+    "lint": "eslint ./src"
+  },
+  "dependencies": {
+    "amqplib": "^1.0.3",
+    "dotenv": "^17.4.2",
+    "nodemailer": "^8.0.5",
+    "pg": "^8.20.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.2.1",
+    "globals": "^17.5.0",
+    "nodemon": "^3.1.14"
+  }
+}
